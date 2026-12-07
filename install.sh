@@ -18,14 +18,14 @@
 
 # install.sh -- fetches the latest liblinuwux.so release and installs it.
 # No git clone, no gcc, no compiler toolchain required. Run via:
-#   curl -fsSL https://raw.githubusercontent.com/brcly/linuwux-runtime/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/MikuDroid/proton-LinUwUx-patch/main/install.sh | sh
 #
 # Building from source instead (build.sh) stays fully supported -- this
 # is just a faster path for anyone who doesn't need or want to compile.
 
 set -eu
 
-REPO="brcly/linuwux-runtime"
+REPO="MikuDroid/proton-LinUwUx-patch"
 BASE_URL="https://github.com/${REPO}/releases/latest/download"
 LIBDIR="${HOME}/.local/lib"
 BINDIR="${HOME}/.local/bin"
