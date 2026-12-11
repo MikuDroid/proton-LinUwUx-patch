@@ -29,7 +29,7 @@ Some older packages include a Windows `launcher.exe`. **On Linux you do not need
 **Prebuilt** (needs `curl`, `sha256sum`):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/brcly/linuwux-runtime/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/MikuDroid/proton-LinUwUx-patch/main/install.sh | sh
 ```
 
 Installs `~/.local/lib/liblinuwux.so` and `~/.local/bin/linuwux`.
@@ -75,7 +75,7 @@ Full setup for **Lutris, Heroic, Faugus, MangoHud order, gamescope limits, and c
 Open an [issue](https://github.com/brcly/linuwux-runtime/issues/new/choose) with:
 
 - `linuwux --version`
-- A log from `LINUWUX_DEBUG=1 linuwux %command%` (or the equivalent on your launcher)
+- A log from `LINUWUX_DEBUG=1 linuwuwx %command%` (or the equivalent on your launcher)
 - GE-Proton/CachyOS version and game/DRM context
 
 ## License
