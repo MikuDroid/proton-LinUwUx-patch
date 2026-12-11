@@ -75,7 +75,7 @@ Full setup for **Lutris, Heroic, Faugus, MangoHud order, gamescope limits, and c
 Open an [issue](https://github.com/brcly/linuwux-runtime/issues/new/choose) with:
 
 - `linuwux --version`
-- A log from `LINUWUX_DEBUG=1 linuwuwx %command%` (or the equivalent on your launcher)
+- A log from `LINUWUX_DEBUG=1 linuwux %command%` (or the equivalent on your launcher)
 - GE-Proton/CachyOS version and game/DRM context
 
 ## License
